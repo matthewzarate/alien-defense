@@ -14,12 +14,15 @@ in industry so far.
 
 See [docs/SPEC.md](docs/SPEC.md) for the full game rules and engine design.
 
-So far: project setup is underway, my Rust -> WASM pipeline is working, CI is next. (11/18/2026)
+So far: the project setup is underway, my Rust -> WASM pipeline is working, CI is next. (11/18/2026)
 
 The game itself (in a nutsell):
 
-	- You play as a UFO with missile firing capability
-	- 
+	- You play as a UFO with missile firing capabilities
+	- Each level you try to take down a chain-linked missiles, while combating randomized 
+    and heat-seeking enemies
+  - How long does your UFO last?
+
 Technical highlights:
 	- Rust + wasm-pack, TypeScript, Vite, Canvas 2D, and the testing tools (cargo test/proptest, Vitest).
 	- The deterministic engine is a seeded RNG with fixed steps, using an integer-based grid
@@ -30,8 +33,8 @@ Technical highlights:
 
 ## Roadmap
 
-- [ ] **M0: Project setup.** Rust → WASM pipeline working (CI next)
-- [ ] **M1: Board and HUD.** 28 × 36 grid, side HUD, fixed-step game loop
+- [X] **M0: Project setup.** Rust -> WASM pipeline working (CI next)
+- [...] **M1: Board and HUD.** 28 × 36 grid, side HUD, fixed-step game loop
 - [ ] **M2: Player.** UFO movement (keys + mouse) and shooting
 - [ ] **M3: Missile chain.** Zig-zag, dives, splitting, DFS around obstacles
 - [ ] **M4: Obstacles.** 4-hit clearing, wreckage, per-level recolor
