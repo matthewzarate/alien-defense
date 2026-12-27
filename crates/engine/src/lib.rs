@@ -1,4 +1,6 @@
 use wasm_bindgen::prelude::*; //bringing wasm-bindgen into scope
+#[allow(dead_code)] // TODO: Remove once GameState uses Board
+mod board;
 #[allow(dead_code)] // TODO: Remove once GameState uses GameConfig
 mod config;
 
