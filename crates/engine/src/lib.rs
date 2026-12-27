@@ -1,4 +1,5 @@
 use wasm_bindgen::prelude::*; //bringing wasm-bindgen into scope
+#[allow(dead_code)] // TODO: Remove once GameState uses GameConfig
 mod config;
 
 // Adding this attribute so that wasm-bindgen generates JS glue for this func

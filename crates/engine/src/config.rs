@@ -8,7 +8,7 @@
 // 6. #[cfg(test)] mod tests for dimensionality checks
 // 7. Cargo needs to see config.rs and must make a link with lib.rs, lib.rs needs declaring of config.rs somewhere in file
 
-struct GameConfig {
+pub struct GameConfig {
     rows: usize,
     cols: usize,
     zone_rows: usize,
@@ -17,17 +17,17 @@ struct GameConfig {
 impl GameConfig {
     // Associated function, GameConfig::new()
     // No parameters, AlienDefense strict row/col/zone_rows requirements
-    fn new() -> Self {
+    pub fn new() -> Self {
         Self {
             rows: 36,
             cols: 28,
             zone_rows: 6,
         }
     }
-    fn zone_top(&self) -> usize {
+    pub fn zone_top(&self) -> usize {
         self.rows - self.zone_rows
     }
-    fn bottom_row(&self) -> usize {
+    pub fn bottom_row(&self) -> usize {
         self.rows - 1
     }
 }
@@ -47,4 +47,3 @@ mod tests {
         assert_eq!(config.bottom_row(), 35);
     }
 }
-
