@@ -30,6 +30,12 @@ impl GameConfig {
     pub fn bottom_row(&self) -> usize {
         self.rows - 1
     }
+    pub fn rows(&self) -> usize {
+        self.rows
+    }
+    pub fn cols(&self) -> usize {
+        self.cols
+    }
 }
 
 #[cfg(test)]
