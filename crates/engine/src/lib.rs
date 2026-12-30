@@ -3,6 +3,8 @@ use wasm_bindgen::prelude::*; //bringing wasm-bindgen into scope
 mod board;
 #[allow(dead_code)] // TODO: Remove once GameState uses GameConfig
 mod config;
+#[allow(dead_code)] // TODO: Remove once TypeScript uses GameState (Part 4)
+mod state;
 
 // Adding this attribute so that wasm-bindgen generates JS glue for this func
 #[wasm_bindgen]

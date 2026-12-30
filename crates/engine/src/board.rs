@@ -6,6 +6,7 @@ pub enum Cell {
     Obstacle { hits_left: u8 },
 }
 
+#[derive(Debug, PartialEq)]
 pub struct Board {
     rows: usize,
     cols: usize,
