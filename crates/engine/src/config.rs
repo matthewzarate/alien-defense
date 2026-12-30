@@ -8,6 +8,7 @@
 // 6. #[cfg(test)] mod tests for dimensionality checks
 // 7. Cargo needs to see config.rs and must make a link with lib.rs, lib.rs needs declaring of config.rs somewhere in file
 
+#[derive(Debug, PartialEq)]
 pub struct GameConfig {
     rows: usize,
     cols: usize,
